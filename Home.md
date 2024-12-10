@@ -69,8 +69,9 @@ Our News Identifier project incorporates several innovative elements that set it
 # Technology Stack
 Our fake news detection project leverages a robust and modern technology stack to ensure efficiency, scalability, and maintainability. Here's an overview of the key components:
 
-* Programming Language: Python
-* Tools: TextBlob, Jupyter Notebook
+* Programming Language: Python, JS
+* Frame-work: Flask
+* Tools: TextBlob, VStudio
 * Machine Learning Models & Data Science: Decision Tree Classifier, XGBoost, KNN, NLTK, Scikit-learn, TensorFlow/Keras, Pandas, Numpy
 * Dataset: Kaggle-Fake News Detection Dataset
 
@@ -88,6 +89,7 @@ Our fake news detection project leverages a robust and modern technology stack t
 * Multi-lingual Support
 * Beyond Text
 * Continuous Model Update
+* Application deployment
 * Feedback Loop Integration
 
 
