@@ -73,7 +73,7 @@ Our fake news detection project leverages a robust and modern technology stack t
 * Frame-work: Flask
 * Tools: TextBlob, VStudio
 * Data Pre-Processing: Pandas, Numpy, NLTK, Doc2Vec
-* ML MOdels: Naive Bayes, SVM, Decision Tree, KNN, Logistic regression, Ensemble models, Neural Network
+* ML Models: Naive Bayes, SVM, Decision Tree, KNN, Logistic regression, Ensemble models, Neural Network
 * Dataset: Kaggle-Fake News Detection Dataset
 
 # About Developer: 
