@@ -72,7 +72,8 @@ Our fake news detection project leverages a robust and modern technology stack t
 * Programming Language: Python, JS
 * Frame-work: Flask
 * Tools: TextBlob, VStudio
-* Machine Learning Models & Data Science: Decision Tree Classifier, XGBoost, KNN, NLTK, Scikit-learn, TensorFlow/Keras, Pandas, Numpy
+* Data Pre-Processing: Pandas, Numpy, NLTK, Doc2Vec
+* ML MOdels: Naive Bayes, SVM, Decision Tree, KNN, Logistic regression, Ensemble models, Neural Network
 * Dataset: Kaggle-Fake News Detection Dataset
 
 # About Developer: 
