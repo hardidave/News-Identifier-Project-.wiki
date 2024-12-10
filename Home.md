@@ -80,14 +80,8 @@ Our fake news detection project leverages a robust and modern technology stack t
 * Dhairya Patel
 * Hardi Dave
 
-# Upcoming Updates:
-* Burndown Charts
-* Snapshots of coding and mapping
-* User manuals
-
 # Future Development
 * Multi-lingual Support
-* Beyond Text
 * Continuous Model Update
 * Application deployment
 * Feedback Loop Integration
