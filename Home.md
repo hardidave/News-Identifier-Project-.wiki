@@ -75,7 +75,8 @@ Our fake news detection project leverages a robust and modern technology stack t
 * Data Pre-Processing: Pandas, Numpy, NLTK, Doc2Vec
 * ML Models: Naive Bayes, SVM, Decision Tree, KNN, Logistic regression, Ensemble models, Neural Network
 * Dataset: Kaggle-Fake News Detection Dataset
-![](https://drive.google.com/file/d/1t-0VuMKYDslEjOX95fG6FTd71NqBV35T/view)
+
+
 
 # About Developer: 
 * Avi Patel
