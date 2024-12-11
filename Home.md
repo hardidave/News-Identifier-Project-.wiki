@@ -85,12 +85,9 @@ Our fake news detection project leverages a robust and modern technology stack t
 # Project Burndown chart:
 ![](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/PHOTO-2024-12-10-15-49-15.jpg)
 
-# 
+# Methodology
+
 ![](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/Untitled.png)
-
-
-# Tried by Website: 
-[Video](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/VIDEO-2024-11-26-11-12-50.mp4)
 
 # Final Demo
 [Video](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/VIDEO-2024-12-10-16-35-11.mp4)
