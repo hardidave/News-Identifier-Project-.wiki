@@ -76,6 +76,22 @@ Our fake news detection project leverages a robust and modern technology stack t
 * ML Models: Naive Bayes, SVM, Decision Tree, KNN, Logistic regression, Ensemble models, Neural Network
 * Dataset: Kaggle-Fake News Detection Dataset
 
+# Project Backlog:
+![](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/PHOTO-2024-12-10-15-52-44.jpg)
+
+# Test Cases:
+![](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/PHOTO-2024-12-10-15-52-47.jpg)
+
+# Project Burndown chart:
+![](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/PHOTO-2024-12-10-15-49-15.jpg)
+
+#
+
+
+# Tried by Website: 
+[Videos](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/VIDEO-2024-11-26-11-12-50.mp4)
+
+# Final Demo
 
 
 # About Developer: 
