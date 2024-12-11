@@ -90,7 +90,10 @@ Our fake news detection project leverages a robust and modern technology stack t
 ![](https://github.com/hardidave/News-Identifier-Project-/blob/main/Image/Untitled.png)
 
 # Final Demo
-[Video](https://drive.google.com/file/d/1FR0CuFq1haP6z4b86n0gf4SZ_NKtRLqf/view?usp=drive_link)
+[Link of Video](https://drive.google.com/file/d/1FR0CuFq1haP6z4b86n0gf4SZ_NKtRLqf/view?usp=drive_link)
+
+# User Manual
+[Link of User Manual](https://drive.google.com/file/d/13CvL6PJrQxo70jS9qDyMPA2KVw1z4e_J/view?usp=drive_link)
 
 
 # About Developer: 
